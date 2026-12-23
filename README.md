@@ -31,7 +31,7 @@ Cinco sistemas que eu fiz para problemas reais: um para a empresa onde trabalho,
 
 [![Prévia: do orçamento à ordem de serviço](imagens/previa-hub.gif)](videos/hub.mp4)
 
-▶ [Assistir ao vídeo completo (43 s)](videos/hub.mp4)
+https://github.com/user-attachments/assets/12425e26-c12e-4ac8-a0d8-22cf42ebe63d
 
 ![Início do Hub, com o que está parado em cada setor](imagens/hub-inicio.png)
 
@@ -60,7 +60,7 @@ Cinco sistemas que eu fiz para problemas reais: um para a empresa onde trabalho,
 
 [![Prévia: a chamada de um grupo](imagens/previa-crisma.gif)](videos/crisma.mp4)
 
-▶ [Assistir ao vídeo completo (43 s)](videos/crisma.mp4)
+https://github.com/user-attachments/assets/49e68bdc-7f5b-4633-b379-af00d0a2383a
 
 | Grupos | Chamada | Faltas | Coordenação |
 |---|---|---|---|
@@ -87,7 +87,7 @@ Cinco sistemas que eu fiz para problemas reais: um para a empresa onde trabalho,
 
 [![Prévia: a Capi muda o vencimento de uma conta e desfaz](imagens/previa-financeiro.gif)](videos/financeiro.mp4)
 
-▶ [Assistir ao vídeo completo (41 s)](videos/financeiro.mp4)
+https://github.com/user-attachments/assets/84d5cb4a-4f25-46dc-8d8c-1d8728031013
 
 ![Tela Hoje, com a previsão até o fim do mês](imagens/financeiro-hoje.png)
 
@@ -115,7 +115,7 @@ Cinco sistemas que eu fiz para problemas reais: um para a empresa onde trabalho,
 
 [![Prévia: marcar uma sessão](imagens/previa-consultorio.gif)](videos/consultorio.mp4)
 
-▶ [Assistir ao vídeo completo (31 s)](videos/consultorio.mp4)
+https://github.com/user-attachments/assets/ca4419e4-7e1a-43fe-a328-dc2c20a64791
 
 ![Início do consultório, com as sessões do dia](imagens/consultorio-inicio.png)
 
@@ -142,7 +142,7 @@ Cinco sistemas que eu fiz para problemas reais: um para a empresa onde trabalho,
 
 [![Prévia: a retrospectiva da semana](imagens/previa-rango.gif)](videos/rango.mp4)
 
-▶ [Assistir ao vídeo completo (49 s)](videos/rango.mp4)
+https://github.com/user-attachments/assets/ce7a3f93-f093-48a8-815a-a5740bfc7c5f
 
 | Hoje | Compras | Cardápio | Retrospectiva |
 |---|---|---|---|
